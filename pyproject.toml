@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnet-calc"
+version = "0.1.0"
+description = "Subnet calculator"
+requires-python = ">=3.10"
+
+[project.scripts]
+subnet-calc = "subnet_calc.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
