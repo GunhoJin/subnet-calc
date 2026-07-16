@@ -70,7 +70,7 @@ IPv4와 IPv6를 지원하는 Windows GUI 서브넷 계산기입니다.
   <img src="docs/screenshot-main.png" alt="서브넷 계산기 메인 창" width="720">
 </p>
 
-> 스크린샷 파일을 `docs/screenshot-main.png`로 넣으면 여기에 표시됩니다.
+
 
 ## 주요 기능
 
